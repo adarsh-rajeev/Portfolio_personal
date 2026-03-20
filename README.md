@@ -1,11 +1,9 @@
+# Portfolio_personal
 
-  # Adarsh_porfolio
+A personal portfolio showcasing my skills, projects, and contact details.
 
-  This is a code bundle for Adarsh_porfolio. The original project is available at https://www.figma.com/design/TbRInyRI7Lx8YvEyQoW5vx/Adarsh_porfolio.
+## Running the code
 
-  ## Running the code
+Run `npm install` to install dependencies.
 
-  Run `npm i` to install the dependencies.
-
-  Run `npm run dev` to start the development server.
-  
+Run `npm run dev` to start the development server.
