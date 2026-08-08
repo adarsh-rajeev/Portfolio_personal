@@ -12,14 +12,14 @@ const cards = [
     icon: User,
     title: "Who Am I?",
     description:
-      "A passionate BCA student deeply curious about technology and its inner workings.",
+      "A passionate Computer Applications student deeply curious about technology and its inner workings.",
     color: "#FF2E2E",
   },
   {
     icon: GraduationCap,
     title: "Education",
     description:
-      "Currently pursuing a Bachelor's in Computer Applications, focusing on fundamentals of computer science.",
+      "Currently pursuing a Degree in Computer Applications, focusing on fundamentals of computer science.",
     color: "#FFD400",
   },
   {
